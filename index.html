@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta content='width=device-width, initial-scale=1' name='viewport'/>
+    <title>مطعم الذواقة</title>
+    
+    <!-- خط عربي من جوجل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;display=swap" rel="stylesheet"/>
+    
+    <!-- ملف الستايل -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <div class='logo'>مطعم الذواقة</div>
+        <nav>
+            <ul>
+                <li><a href='#home'>الرئيسية</a></li>
+                <li><a href='#menu'>القائمة</a></li>
+                <li><a href='#reservation'>حجز طاولة</a></li>
+                <li><a href='#contact'>اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <div class='hero' id='home'>
+        <h1>أشهى المأكولات الشرقية والغربية</h1>
+        <p>تجربة طعام لا تُنسى في أجواء عائلية مميزة</p>
+        <a href='#menu' class='btn'>شاهد القائمة</a>
+    </div>
+
+    <!-- قسم القائمة -->
+    <section id='menu'>
+        <h2 class='section-title'>قائمة الطعام والأسعار</h2>
+        <div class='menu-grid'>
+            <!-- وجبة 1 -->
+            <div class='menu-item'>
+                <div class='menu-img' style='background-image: url("https://source.unsplash.com/400x300/?burger")'></div>
+                <div class='menu-details'>
+                    <span class='menu-title'>برجر كلاسيك <span class='menu-price'>150 ج.م</span></span>
+                    <p class='menu-desc'>لحم بقري مشوي مع الجبن والخس والطماطم.</p>
+                </div>
+            </div>
+            <!-- وجبة 2 -->
+            <div class='menu-item'>
+                <div class='menu-img' style='background-image: url("https://source.unsplash.com/400x300/?pizza")'></div>
+                <div class='menu-details'>
+                    <span class='menu-title'>بيتزا إيطالي <span class='menu-price'>200 ج.م</span></span>
+                    <p class='menu-desc'>عجينة رقيقة مع صلصة الطماطم والموزاريلا.</p>
+                </div>
+            </div>
+            <!-- وجبة 3 -->
+            <div class='menu-item'>
+                <div class='menu-img' style='background-image: url("https://source.unsplash.com/400x300/?grill")'></div>
+                <div class='menu-details'>
+                    <span class='menu-title'>مشاوي مشكلة <span class='menu-price'>350 ج.م</span></span>
+                    <p class='menu-desc'>كباب وكفتة وشيش طاووق مع الأرز.</p>
+                </div>
+            </div>
+             <!-- وجبة 4 -->
+            <div class='menu-item'>
+                <div class='menu-img' style='background-image: url("https://source.unsplash.com/400x300/?pasta")'></div>
+                <div class='menu-details'>
+                    <span class='menu-title'>مكرونة وايت صوص <span class='menu-price'>120 ج.م</span></span>
+                    <p class='menu-desc'>مكرونة بنا مع صوص الكريمة والمشروم.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الحجز -->
+    <section id='reservation' style='background-color: #eee;'>
+        <h2 class='section-title'>حجز طاولة</h2>
+        <div class='reservation-form'>
+            <div class='form-group'>
+                <label>الاسم</label>
+                <input type='text' id='resName' placeholder='أدخل اسمك'/>
+            </div>
+            <div class='form-group'>
+                <label>رقم الهاتف</label>
+                <input type='tel' id='resPhone' placeholder='01xxxxxxxxx'/>
+            </div>
+            <div class='form-group'>
+                <label>عدد الأفراد</label>
+                <select id='resPeople'>
+                    <option>2</option>
+                    <option>4</option>
+                    <option>6</option>
+                    <option>أكثر من 6</option>
+                </select>
+            </div>
+            <div class='form-group'>
+                <label>التاريخ والوقت</label>
+                <input type='datetime-local' id='resDate'/>
+            </div>
+            <button class='btn' onclick='sendToWhatsapp()' style='width:100%'>تأكيد الحجز عبر واتساب</button>
+        </div>
+    </section>
+
+    <!-- قسم التواصل والخريطة -->
+    <section id='contact'>
+        <h2 class='section-title'>تواصل معنا</h2>
+        <div class='contact-container'>
+            <div class='contact-info'>
+                <div class='contact-item'>
+                    <span class='contact-icon'>📞</span>
+                    <span>01555555555</span>
+                </div>
+                <div class='contact-item'>
+                    <span class='contact-icon'>📍</span>
+                    <span>القاهرة، وسط البلد، شارع المطاعم</span>
+                </div>
+                <div class='contact-item'>
+                    <span class='contact-icon'>⏰</span>
+                    <span>يومياً من 10 صباحاً حتى 12 منتصف الليل</span>
+                </div>
+            </div>
+            <div class='map-container'>
+                <!-- خريطة جوجل تجريبية -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.1637367698!2d31.2357!3d30.0444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzM5LjgiTiAzMcKwMTQnMDguNSJF!5e0!3m2!1sen!2seg!4v1600000000000!5m2!1sen!2seg" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>جميع الحقوق محفوظة © 2023 مطعم الذواقة - موقع تجريبي</p>
+    </footer>
+
+    <!-- سكربت الحجز -->
+    <script>
+    function sendToWhatsapp() {
+        var name = document.getElementById('resName').value;
+        var phone = document.getElementById('resPhone').value;
+        var people = document.getElementById('resPeople').value;
+        var date = document.getElementById('resDate').value;
+
+        if(name === "" || phone === "") {
+            alert("يرجى ملء الاسم ورقم الهاتف");
+            return;
+        }
+
+        var message = "مرحباً، أرغب في حجز طاولة.%0a" + 
+                      "الاسم: " + name + "%0a" +
+                      "الهاتف: " + phone + "%0a" +
+                      "العدد: " + people + "%0a" +
+                      "الموعد: " + date;
+
+        var whatsappUrl = "https://wa.me/201555555555?text=" + message;
+        window.open(whatsappUrl, '_blank');
+    }
+    </script>
+</body>
+</html>
